@@ -1,6 +1,6 @@
 ---
 name: sigmaos-emacs-ui-theme-directory-maintenance
-description: Maintain SigmaOS-emacs-ui-theme-directory (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-emacs-ui-theme-directory (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-emacs-ui-theme-directory Maintenance & Parity Skill
